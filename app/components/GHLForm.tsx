@@ -98,7 +98,7 @@ export default function GHLForm() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* GHL Form */}
-            <div className="bg-white rounded-3xl shadow-xl overflow-hidden">
+            <div className="bg-white rounded-3xl shadow-xl overflow-auto">
               <iframe
                 src="https://api.carasant.com/widget/form/DkUo8xPvpVobxtBE59YW"
                 style={{width:'100%', height:'777px', border:'none', borderRadius:'0'}}
